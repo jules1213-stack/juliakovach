@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Julia Kovach - Résumé</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Fun fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&family=Nunito:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: "Nunito", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: linear-gradient(180deg, #eef2ff 0%, #fdf2ff 40%, #fefce8 100%);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    h1, h2, h3, .navbar-brand {
+      font-family: "Poppins", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    .navbar {
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.15);
+    }
+
+    .resume-wrapper {
+      max-width: 900px;
+      margin: 2.5rem auto;
+      padding: 0 1rem;
+      flex: 1 0 auto;
+    }
+
+    .resume-card {
+      background-color: rgba(255, 255, 255, 0.98);
+      border-radius: 18px;
+      box-shadow:
+        0 18px 40px rgba(148, 163, 184, 0.5),
+        0 0 0 1px rgba(148, 163, 184, 0.25);
+      padding: 2rem 1.8rem;
+    }
+
+    hr {
+      border-top: 1px solid rgba(148, 163, 184, 0.6);
+    }
+
+    .section-title {
+      font-size: 1.1rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: #6b7280;
+      font-weight: 700;
+      margin-bottom: 0.35rem;
+    }
+
+    .subheading {
+      font-weight: 600;
+      margin-bottom: 0.2rem;
+    }
+
+    .item-meta {
+      font-size: 0.9rem;
+      color: #6b7280;
+    }
+
+    ul {
+      padding-left: 1.25rem;
+    }
+
+    footer {
+      margin-top: auto;
+    }
+  </style>
+</head>
+<body>
+  <!-- Top Navigation -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Julia Kovach</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="resume.html">Résumé</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="scratch.html">Scratch Page</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Résumé Content -->
+  <main class="resume-wrapper">
+    <div class="resume-card">
+      <!-- Name / Header -->
+      <header class="mb-4 text-center">
+        <h1 class="mb-1">Julia Kovach</h1>
+        <p class="mb-0">
+          Provo, UT •
+          <a href="mailto:Julia.n.willhite@gmail.com">Julia.n.willhite@gmail.com</a> •
+          (702) 468-6711
+        </p>
+      </header>
+
+      <!-- Summary -->
+      <section class="mb-4">
+        <div class="section-title">Summary</div>
+        <hr>
+        <p>
+          Pre-business student at Brigham Young University with an Associate of Business from the
+          College of Southern Nevada and three years of leadership experience at Chick-fil-A.
+          Strong background in customer service, cash handling, and training team members, combined
+          with ongoing experience mentoring youth and supporting families through church service and
+          babysitting. Detail-oriented, reliable, and motivated to contribute in customer-facing and
+          business-focused roles.
+        </p>
+      </section>
+
+      <!-- Education -->
+      <section class="mb-4">
+        <div class="section-title">Education</div>
+        <hr>
+
+        <div class="mb-3">
+          <p class="subheading mb-0">Brigham Young University</p>
+          <p class="item-meta mb-1">Provo, UT</p>
+          <p class="mb-0"><em>Pre-Business Student</em></p>
+          <p class="item-meta mb-0">Expected Graduation: Winter 2028</p>
+        </div>
+
+        <div class="mb-3">
+          <p class="subheading mb-0">College of Southern Nevada</p>
+          <p class="item-meta mb-1">Las Vegas, NV</p>
+          <p class="mb-0"><em>Associate of Business</em></p>
+          <p class="item-meta mb-0">Graduated: May 2025</p>
+        </div>
+      </section>
+
+      <!-- Experience -->
+      <section class="mb-4">
+        <div class="section-title">Experience</div>
+        <hr>
+
+        <!-- Chick-fil-A -->
+        <div class="mb-3">
+          <p class="subheading mb-0">Senior Shift Leader</p>
+          <p class="item-meta mb-1"><em>Chick-fil-A</em> – Las Vegas, NV | May 2022 – May 2025</p>
+          <ul class="mb-0">
+            <li>Handled customer issues and resolved concerns in a professional, friendly manner.</li>
+            <li>Implemented new rules and procedures to improve shift operations and team consistency.</li>
+            <li>Took disciplinary actions when needed while maintaining team morale and accountability.</li>
+            <li>Prepared the restaurant for seasonal menu items, including coordinating training for team members.</li>
+            <li>Counted tills and managed the change fund to ensure accurate cash handling and reconciliation.</li>
+            <li>Ran breaks and oversaw entire shifts to keep service smooth and organized during busy periods.</li>
+          </ul>
+        </div>
+
+        <!-- Babysitting -->
+        <div class="mb-3">
+          <p class="subheading mb-0">Babysitter</p>
+          <p class="item-meta mb-1"><em>Private Families</em> – Various Locations | 2021 – Present</p>
+          <ul class="mb-0">
+            <li>Cared for children ages 0–5 in a home environment, ensuring their safety and well-being.</li>
+            <li>Prepared meals and snacks according to family preferences and dietary needs.</li>
+            <li>Managed bedtime routines, including hygiene, stories, and putting children to bed on time.</li>
+            <li>Kept the house clean and organized while parents were away.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Volunteer & Service -->
+      <section class="mb-4">
+        <div class="section-title">Volunteer &amp; Service</div>
+        <hr>
+
+        <div class="mb-3">
+          <p class="subheading mb-0">Youth Leader / Primary Teacher</p>
+          <p class="item-meta mb-1"><em>The Church of Jesus Christ of Latter-day Saints</em> – Various Locations | 2021 – Present</p>
+          <ul class="mb-0">
+            <li>Planned and led activities for youth, helping create a positive and welcoming environment.</li>
+            <li>Helped organize events in coordination with other leaders to support youth and their families.</li>
+            <li>Coordinated with bishops and stake leaders to meet the needs of youth in the congregation.</li>
+            <li>Mentored youth one-on-one, offering encouragement and guidance.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section class="mb-4">
+        <div class="section-title">Skills</div>
+        <hr>
+        <div class="row">
+          <div class="col-md-6">
+            <h3 class="h6">Technical &amp; Practical Skills</h3>
+            <ul>
+              <li>Customer service and conflict resolution</li>
+              <li>Cash handling, tills, and change fund reconciliation</li>
+              <li>Training and onboarding new employees</li>
+              <li>Basic Excel and Google Sheets</li>
+              <li>Point-of-sale (POS) systems and accurate order entry</li>
+            </ul>
+          </div>
+          <div class="col-md-6">
+            <h3 class="h6">Soft Skills</h3>
+            <ul>
+              <li>Communication</li>
+              <li>Leadership</li>
+              <li>Teamwork and collaboration</li>
+              <li>Problem solving</li>
+              <li>Time management</li>
+              <li>Adaptability and working under pressure</li>
+              <li>Organization and attention to detail</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Awards -->
+      <section class="mb-2">
+        <div class="section-title">Awards</div>
+        <hr>
+        <ul class="mb-0">
+          <li>Shift Leader of the Month – Chick-fil-A (for outstanding performance and leadership)</li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-3">
+    <small>&copy; <span id="year"></span> Julia Kovach</small>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // Set current year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
